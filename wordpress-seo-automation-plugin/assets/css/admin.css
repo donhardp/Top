@@ -1,0 +1,216 @@
+/**
+ * Admin CSS for SEO Automation Plugin
+ */
+
+.seo-auto-score-container {
+    text-align: center;
+    padding: 15px;
+}
+
+.seo-auto-score-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #f0f0f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #3c434a;
+    transition: all 0.3s ease;
+}
+
+.seo-auto-score-circle.excellent {
+    background: #4CAF50;
+    color: white;
+}
+
+.seo-auto-score-circle.good {
+    background: #8BC34A;
+    color: white;
+}
+
+.seo-auto-score-circle.fair {
+    background: #FFC107;
+    color: #333;
+}
+
+.seo-auto-score-circle.poor {
+    background: #F44336;
+    color: white;
+}
+
+.seo-auto-score-text {
+    font-size: 13px;
+    color: #666;
+    margin: 10px 0;
+}
+
+#seo-auto-issues,
+#seo-auto-suggestions,
+#seo-auto-keyword-data {
+    background: #fff;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#seo-auto-issues h4,
+#seo-auto-suggestions h4,
+#seo-auto-keyword-data h4 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #3c434a;
+}
+
+#seo-auto-issues-list,
+#seo-auto-suggestions-list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+#seo-auto-issues-list li {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+#seo-auto-issues-list li.high {
+    color: #F44336;
+}
+
+#seo-auto-issues-list li.medium {
+    color: #FF9800;
+}
+
+#seo-auto-keyword-list {
+    margin-top: 10px;
+}
+
+.keyword-item {
+    padding: 8px;
+    margin: 5px 0;
+    background: #f9f9f9;
+    border-radius: 4px;
+    border-left: 4px solid #0073aa;
+}
+
+.keyword-item.missing {
+    border-left-color: #F44336;
+}
+
+.keyword-item.low {
+    border-left-color: #FF9800;
+}
+
+.keyword-item.good {
+    border-left-color: #4CAF50;
+}
+
+.keyword-item .keyword-name {
+    font-weight: bold;
+    display: block;
+}
+
+.keyword-item .keyword-stats {
+    font-size: 11px;
+    color: #666;
+    margin-top: 4px;
+}
+
+/* Progress bar for keyword density */
+.seo-auto-density-bar {
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.seo-auto-density-fill {
+    height: 100%;
+    background: #4CAF50;
+    transition: width 0.3s ease;
+}
+
+.seo-auto-density-fill.warning {
+    background: #FF9800;
+}
+
+.seo-auto-density-fill.danger {
+    background: #F44336;
+}
+
+/* Research tool styles */
+.seo-auto-research-section {
+    margin: 20px 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.seo-auto-suggestion-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+@media screen and (max-width: 782px) {
+    .seo-auto-suggestion-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Loading spinner */
+.seo-auto-loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.seo-auto-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Notification messages */
+.seo-auto-notification {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+.seo-auto-notification.success {
+    background: #d4edda;
+    border-left-color: #28a745;
+    color: #155724;
+}
+
+.seo-auto-notification.error {
+    background: #f8d7da;
+    border-left-color: #dc3545;
+    color: #721c24;
+}
+
+.seo-auto-notification.info {
+    background: #d1ecf1;
+    border-left-color: #17a2b8;
+    color: #0c5460;
+}
