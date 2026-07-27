@@ -1,0 +1,33 @@
+```
+# Dependencies
+node_modules/
+
+# WordPress specific
+wp-content/plugins/wordpress-seo-automation-plugin/.DS_Store
+wordpress-seo-automation-plugin/.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.min.css
+```
